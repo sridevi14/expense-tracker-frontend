@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#4F46E5"/>
+
+  <!-- Wallet outline -->
+  <path d="M 16 20 L 48 20 Q 50 20 50 22 L 50 48 Q 50 50 48 50 L 16 50 Q 14 50 14 48 L 14 22 Q 14 20 16 20"
+        fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Wallet flap -->
+  <path d="M 16 28 L 48 28 Q 50 28 50 30 L 50 32 Q 50 34 48 34 L 16 34"
+        fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Rupee symbol (₹) -->
+  <g transform="translate(32, 40)">
+    <!-- Top horizontal line -->
+    <line x1="-6" y1="-12" x2="6" y2="-12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Vertical stem with curves -->
+    <path d="M -2 -12 Q -6 -6 -4 0 Q -2 4 2 4 L 6 4"
+          fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Bottom horizontal line -->
+    <line x1="-6" y1="8" x2="6" y2="8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Highlight for card in wallet -->
+  <rect x="26" y="36" width="12" height="8" rx="1" fill="rgba(255,255,255,0.2)"/>
+</svg>
