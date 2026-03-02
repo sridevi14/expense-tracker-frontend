@@ -22,9 +22,20 @@ export default function Layout() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
           <div className="flex items-center gap-8">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-gradient-to-br from-indigo-600 to-indigo-400 rounded-lg flex items-center justify-center text-white text-sm font-bold shadow-sm">
-                ₹
-              </div>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                className="w-8 h-8 rounded-sm"
+                style={{ backgroundColor: "#f3f4f6" }}
+              >
+                <image
+                  href="/favicon.svg"
+                  width="32"
+                  height="32"
+                  style={{ borderRadius: "4px" }}
+                />
+              </svg>
               <h1 className="text-lg font-bold text-gray-900">
                 Expense<span className="text-indigo-600">Tracker</span>
               </h1>
