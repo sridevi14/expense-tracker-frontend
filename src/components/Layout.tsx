@@ -1,5 +1,6 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useAuthStore } from "../store/authStore";
+import ChatWidget from "./ChatWidget";
 
 const navItems = [
   { to: "/", label: "Dashboard" },
@@ -78,6 +79,7 @@ export default function Layout() {
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Outlet />
       </main>
+      <ChatWidget />
     </div>
   );
 }
